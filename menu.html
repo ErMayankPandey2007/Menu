@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        ul{
+            list-style: none;
+        }
+        ul li{
+height: 50px;
+width: 200px;
+background: green;
+float: left;
+text-align: center;
+}
+ul li a{
+    text-decoration: none;
+    
+}
+ul li a:hover{
+    background-color: gray;
+    color: yellow;
+    display: block;
+}
+ul ul{
+    display: none;
+}
+ul li :hover>ul{
+    display: block;
+}
+ul ul ul{
+    margin-left: 200px;
+    margin-top: -50px;
+} 
+ 
+#tri{
+    height: 0px;
+    width: 0px;
+    border-top: 150px solid red;
+    border-right: 150px solid green;
+    border-bottom: 150px solid yellow;
+    border-left: 150px solid purple;
+}
+        
+    </style>
+</head>
+<body>
+ <ul>
+    <li><a href="">Home</a></li>
+    <li><a href="">About</a></li>
+    <li><a href="">contact us</a></li>
+    <li><a href="">Gallery</a>
+    <ul>
+        <li><a href="">image</a></li>
+        <li><a href="">video</a>
+        <ul>
+            <li><a href="">video1</a></li>
+            <li><a href="">video2</a></li>
+        </ul> </li>
+    </ul></li>
+    <li><a href="">login</a></li>
+    <li><a href="">library</a></li>
+    <div id="tri">
+
+    </div>
+ </ul>   
+</body>
+</html>
